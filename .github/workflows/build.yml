@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     container: debian:bullseye
     steps:
-      - run: apt-get update && apt-get install -y g++ make zip unzip file binutils libsdl2-dev libsdl2-ttf-dev fonts-dejavu-core ca-certificates
+      - run: apt-get update && apt-get install -y g++ make zip unzip file binutils libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev fonts-dejavu-core ca-certificates
       - uses: actions/checkout@v4
       - run: make test && make package
       - name: Verificações
